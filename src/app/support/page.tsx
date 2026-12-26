@@ -11,7 +11,15 @@ export const metadata: Metadata = {
 const faq: { q: string; a: React.ReactNode }[] = [
   {
     q: "How much does Sotto cost?",
-    a: "Sotto is free on iPhone and Mac. All features are included, with no subscriptions or in-app purchases.",
+    a: "Record and transcribe as many notes as you like and keep up to 5 project folders for free. A one-time purchase of €9.99 unlocks unlimited folders for life on iPhone and Mac. Local prices may vary.",
+  },
+  {
+    q: "What happens when I reach 5 folders?",
+    a: "You can keep recording, editing and moving notes in every existing folder. Delete a folder to free up a slot. Its notes stay in All Notes.",
+  },
+  {
+    q: "How do I restore unlimited folders?",
+    a: "Sign in to the App Store with the Apple Account you used to buy the upgrade. In Sotto, open Settings, choose Unlock Unlimited Folders, then Restore Purchases.",
   },
   {
     q: "Which languages does Sotto understand?",

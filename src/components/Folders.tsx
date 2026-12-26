@@ -86,8 +86,8 @@ export function Folders() {
             </h2>
           </div>
           <p className="section-lede" data-enter>
-            Give each project its own folder, with a color and a symbol. Open Moto, press record, and the note lands
-            in Moto. Move anything later with a swipe, or drag it on the Mac.
+            Open a folder and press record. Your note goes straight into that project. Get 5 folders free or pay
+            €9.99 once for unlimited folders on iPhone and Mac.
           </p>
         </header>
 

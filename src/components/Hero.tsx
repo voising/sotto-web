@@ -37,7 +37,7 @@ export function Hero() {
       <div className="shell hero-grid">
         <div className="hero-copy">
           <p className="hero-eyebrow eyebrow" data-enter>
-            <span className="eyebrow-dot" /> Free voice notes for iPhone and Mac
+            <span className="eyebrow-dot" /> Voice notes for iPhone and Mac
           </p>
           <h1 id="hero-title" className="hero-title" data-enter>
             Say it once.

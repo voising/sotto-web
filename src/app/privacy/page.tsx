@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function Privacy() {
   return (
-    <ProsePage eyebrow="Privacy" title={<>Your notes are <em>yours.</em></>} updated="December 25, 2026">
+    <ProsePage eyebrow="Privacy" title={<>Your notes are <em>yours.</em></>} updated="December 26, 2026">
       <p className="prose-lead">
         {SITE.name} is made by {SITE.company}. We don&rsquo;t collect your recordings, your transcripts or anything
         about how you use the app. We have no servers that could receive them.
@@ -44,6 +44,12 @@ export default function Privacy() {
       <p>
         On iPhone you can also choose to save each note as a text file in iCloud Drive. This is off unless you turn it
         on.
+      </p>
+
+      <h2>Purchases</h2>
+      <p>
+        Apple handles payment for unlimited folders. Sotto checks the purchase on your device through the App Store.
+        We don&rsquo;t receive your payment details.
       </p>
 
       <h2>Sharing</h2>
